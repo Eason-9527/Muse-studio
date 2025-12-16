@@ -1,0 +1,5 @@
+{
+  "name": "Muse Studio AI",
+  "description": "A professional AI photo studio capable of transforming portraits into six distinct artistic styles using the Nano Banana model.",
+  "requestFramePermissions": []
+}
